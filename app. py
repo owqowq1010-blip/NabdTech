@@ -1,1 +1,9 @@
 
+import streamlit as st
+
+st.set_page_config(page_title="نبض تك - NabdTech", page_icon="💓")
+
+st.title("💓 نبض تك - NabdTech")
+st.write("مساعد ذكي بدون نت لطلاب كلية المجتمع - يريم")
+
+st.info("مرحباً بك في مشروع نبض تك - جاري ربط المحركات...")
