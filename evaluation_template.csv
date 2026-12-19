@@ -1,0 +1,1 @@
+case_id,device,cpu,ram_gb,file_type,file_size_mb,pages,question_type,expected_answer,actual_answer,answer_correct,source_page_correct,extraction_seconds,retrieval_seconds,answer_seconds,peak_ram_mb,notes

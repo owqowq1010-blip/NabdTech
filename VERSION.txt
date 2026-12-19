@@ -1,0 +1,6 @@
+NabdTech 2.0.0
+Status: Academic development build
+Python syntax check: passed
+Core unit tests: 3 passed
+Full desktop runtime test: not performed in this environment (Streamlit is not installed here)
+Android APK: not built; Android Studio build and device test required
